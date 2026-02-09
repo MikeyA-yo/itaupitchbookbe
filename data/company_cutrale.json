@@ -1,0 +1,73 @@
+{
+    "id": "cutrale",
+    "name": "Cutrale",
+    "sector": "Orange Juice Production",
+    "region": "São Paulo, Brazil",
+    "description": "Cutrale is a global leader in citrus processing, known for its premium quality orange juice and extensive orchard ownership across Brazil and the United States.",
+    "financials": {
+        "currency": "BRL",
+        "lastFiscalYear": 2025,
+        "revenue": [
+            {
+                "year": 2023,
+                "value": 7200
+            },
+            {
+                "year": 2024,
+                "value": 7800
+            },
+            {
+                "year": 2025,
+                "value": 8400
+            }
+        ],
+        "ebitda": [
+            {
+                "year": 2023,
+                "value": 1152
+            },
+            {
+                "year": 2024,
+                "value": 1326
+            },
+            {
+                "year": 2025,
+                "value": 1512
+            }
+        ],
+        "ebitdaMargin": [
+            {
+                "year": 2023,
+                "value": 16.0
+            },
+            {
+                "year": 2024,
+                "value": 17.0
+            },
+            {
+                "year": 2025,
+                "value": 18.0
+            }
+        ]
+    },
+    "valuation": {
+        "evEbitda": 9.0,
+        "enterpriseValue": 13608,
+        "equityValue": 11800
+    },
+    "keyMetrics": {
+        "processingCapacity": "420,000 tonnes/year",
+        "exportShare": "78%",
+        "employees": 3800,
+        "sustainabilityCertifications": [
+            "Rainforest Alliance",
+            "BONSUCRO"
+        ]
+    },
+    "investmentHighlights": [
+        "Dual-hemisphere production capabilities (Brazil + Florida)",
+        "Premium brand positioning in European markets",
+        "Strong retail partnerships in North America",
+        "Advanced R&D in citrus genetics"
+    ]
+}

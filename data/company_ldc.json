@@ -1,0 +1,73 @@
+{
+    "id": "ldc",
+    "name": "Louis Dreyfus Company (LDC)",
+    "sector": "Diversified Agribusiness / Citrus Division",
+    "region": "Global (Citrus operations in Brazil)",
+    "description": "LDC's Citrus division is a major player in the Brazilian orange juice market, leveraging the company's global trading network and logistics infrastructure.",
+    "financials": {
+        "currency": "BRL",
+        "lastFiscalYear": 2025,
+        "revenue": [
+            {
+                "year": 2023,
+                "value": 5800
+            },
+            {
+                "year": 2024,
+                "value": 6200
+            },
+            {
+                "year": 2025,
+                "value": 6800
+            }
+        ],
+        "ebitda": [
+            {
+                "year": 2023,
+                "value": 812
+            },
+            {
+                "year": 2024,
+                "value": 930
+            },
+            {
+                "year": 2025,
+                "value": 1088
+            }
+        ],
+        "ebitdaMargin": [
+            {
+                "year": 2023,
+                "value": 14.0
+            },
+            {
+                "year": 2024,
+                "value": 15.0
+            },
+            {
+                "year": 2025,
+                "value": 16.0
+            }
+        ]
+    },
+    "valuation": {
+        "evEbitda": 7.5,
+        "enterpriseValue": 8160,
+        "equityValue": 7200
+    },
+    "keyMetrics": {
+        "processingCapacity": "320,000 tonnes/year",
+        "exportShare": "72%",
+        "employees": 2800,
+        "sustainabilityCertifications": [
+            "FSA Gold",
+            "ISO 14001"
+        ]
+    },
+    "investmentHighlights": [
+        "Backed by global LDC trading and logistics network",
+        "Diversified commodity exposure reduces risk",
+        "Strong presence in Asian export markets",
+        "Strategic partnerships with major food & beverage companies"
+    ]
+}

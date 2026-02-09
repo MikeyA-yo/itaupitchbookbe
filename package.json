@@ -1,0 +1,23 @@
+{
+  "name": "pitchbookbe",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.40.0",
+    "@google/generative-ai": "^0.21.0",
+    "@hono/node-server": "^1.19.9",
+    "@hono/zod-validator": "^0.4.3",
+    "dotenv": "^17.2.4",
+    "hono": "^4.11.8",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.17",
+    "tsx": "^4.7.1",
+    "typescript": "^5.8.3"
+  }
+}

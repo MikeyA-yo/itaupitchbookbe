@@ -1,0 +1,73 @@
+{
+    "id": "citrosuco",
+    "name": "Citrosuco",
+    "sector": "Orange Juice Production",
+    "region": "Rio Grande do Sul, Brazil",
+    "description": "Citrosuco is one of the world's largest orange juice producers, with vertically integrated operations spanning from farming to processing and distribution.",
+    "financials": {
+        "currency": "BRL",
+        "lastFiscalYear": 2025,
+        "revenue": [
+            {
+                "year": 2023,
+                "value": 8500
+            },
+            {
+                "year": 2024,
+                "value": 9200
+            },
+            {
+                "year": 2025,
+                "value": 10100
+            }
+        ],
+        "ebitda": [
+            {
+                "year": 2023,
+                "value": 1275
+            },
+            {
+                "year": 2024,
+                "value": 1472
+            },
+            {
+                "year": 2025,
+                "value": 1717
+            }
+        ],
+        "ebitdaMargin": [
+            {
+                "year": 2023,
+                "value": 15.0
+            },
+            {
+                "year": 2024,
+                "value": 16.0
+            },
+            {
+                "year": 2025,
+                "value": 17.0
+            }
+        ]
+    },
+    "valuation": {
+        "evEbitda": 8.5,
+        "enterpriseValue": 14595,
+        "equityValue": 12500
+    },
+    "keyMetrics": {
+        "processingCapacity": "500,000 tonnes/year",
+        "exportShare": "85%",
+        "employees": 4500,
+        "sustainabilityCertifications": [
+            "Rainforest Alliance",
+            "FSA Silver"
+        ]
+    },
+    "investmentHighlights": [
+        "Market leader in Brazilian FCOJ exports",
+        "Vertically integrated supply chain",
+        "Strong relationships with global beverage companies",
+        "Significant capacity expansion completed in 2024"
+    ]
+}
