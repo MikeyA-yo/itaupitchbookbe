@@ -46,6 +46,8 @@ Key Highlights:
 ${company.investmentHighlights.map((h) => `- ${h}`).join("\n")}
 
 Write in a professional, investment banking tone. Focus on value creation and strategic positioning.
+
+IMPORTANT: Output plain text only. Do NOT use markdown formatting (no asterisks, hashtags, bullet points with dashes, or any special characters for formatting). Write clean, readable prose.
 `,
 
   investment_thesis: (company) => `
@@ -63,8 +65,10 @@ Company Details:
 Key Highlights:
 ${company.investmentHighlights.map((h) => `- ${h}`).join("\n")}
 
-Format each bullet point as: **[Theme]**: [2-3 sentence explanation]
+Format each bullet point as: [Theme]: [2-3 sentence explanation]
 Focus on: market leadership, growth trajectory, operational excellence, and strategic value to acquirers.
+
+IMPORTANT: Output plain text only. Do NOT use markdown formatting (no asterisks, hashtags, or special characters). Use simple numbered lists (1. 2. 3.) if needed, but no markdown syntax.
 `,
 
   market_overview: (company) => `
@@ -80,6 +84,8 @@ Include:
 - Why this is an attractive sector for M&A activity
 
 Write in a professional, data-driven investment banking tone.
+
+IMPORTANT: Output plain text only. Do NOT use markdown formatting (no asterisks, hashtags, bullet points with dashes, or any special characters for formatting). Write clean, readable prose.
 `,
 };
 
